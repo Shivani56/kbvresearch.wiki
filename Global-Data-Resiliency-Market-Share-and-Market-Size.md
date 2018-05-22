@@ -1,4 +1,4 @@
-Global D[Data Resiliency Market](https://kbvresearch.com/news/data-resiliency-market-size/) Size
+Global [Data Resiliency Market](https://kbvresearch.com/news/data-resiliency-market-size/) Size
 
 The Global Data Resiliency Market size seems to attain $25.8 billion by 2023, rising at industry growth of 17% CAGR during the estimate time period.
 Global Data Resiliency Market Overview
