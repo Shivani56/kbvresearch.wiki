@@ -9,7 +9,7 @@ Injecting contrast media into the arteries of patients helps in visualization of
 The growing geriatric population along with a rapid surge in chronic diseases and the mandate for minimal-invasive diagnosis are propelling the growth and development of contrast injector systems.
 Furthermore, the proliferation of healthcare expenditure and the emergence of complex diseases in evolving economies are creating money-spinning opportunities for industry.
 
-According to a recent report by KBV Research, one of the leading market research companies, the global contrast injector system market is anticipated to reach $1.04 billion by 2024, growing at a CAGR of 7.9% over their estimated period.
+According to a recent report by KBV Research, one of the leading market research companies, the global contrast injector system market is anticipated to reach $1.03 billion by 2024, growing at a CAGR of 7.9% over their estimated period.
 
 **CT Injector Systems**
 
