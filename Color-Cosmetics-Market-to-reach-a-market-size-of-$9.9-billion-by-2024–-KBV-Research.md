@@ -71,7 +71,7 @@ Coty Inc.
 
 **Related Reports:**
 
-North America Market
-Europe Market
-Asia Pacific Market
-LAMEA Market
+[North America Market](https://www.kbvresearch.com/north-america-color-cosmetics-market/)
+[Europe Market](https://www.kbvresearch.com/europe-color-cosmetics-market/)
+[Asia Pacific Market](https://www.kbvresearch.com/asia-pacific-color-cosmetics-market/)
+[LAMEA Market](https://www.kbvresearch.com/lamea-color-cosmetics-market/)
