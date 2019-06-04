@@ -36,7 +36,9 @@ Emergency Medicine
 
 Other Applications
 
+
 ### By Geography
+
 
 North America
 
@@ -48,7 +50,9 @@ Mexico
 
 Rest of North America
 
+
 Europe
+
 
 Germany
 
@@ -64,7 +68,9 @@ Italy
 
 Rest of Europe
 
+
 Asia Pacific
+
 
 China
 
@@ -80,7 +86,9 @@ Malaysia
 
 Rest of Asia Pacific
 
+
 LAMEA
+
 
 Brazil
 
