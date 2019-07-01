@@ -10,102 +10,149 @@ The market research report has exhaustive quantitative insights providing a clea
 
 Full Report: https://www.kbvresearch.com/procurement-analytics-market/
 
-Global Procurement Analytics Market Segmentation
+## Global Procurement Analytics Market Segmentation
 
-By Component
+### By Component
 
-•	Solution
+**•	Solution**
 
-•	Services
+**•	Services**
 
 Integration & Deployment
+
 Training & Consulting
+
 Support & Maintenance
 
-By Organization Size
+### By Organization Size
 
 Large Enterprises
+
 Small & Medium-Sized Enterprises
 
-By Deployment mode
+### By Deployment mode
 
 On Premise
+
 Cloud
 
-By End User
+### ### By End User
 
 Retail & Ecommerce
+
 Healthcare & Life Sciences
+
 Energy & Utilities
+
 Telecom & IT
+
 Manufacturing
+
 Government & Defense
+
 Others
 
-By Geography
+### ### By Geography
 
-North America
+**North America**
 
 US
+
 Canada
+
 Mexico
+
 Rest of North America
 
-Europe
+**Europe**
 
 Germany
+
 UK
+
 France
+
 Russia
+
 Spain
+
 Italy
+
 Rest of Europe
 
-Asia Pacific
+**Asia Pacific**
 
 China
+
 Japan
+
 India
+
 South Korea
+
 Singapore
+
 Malaysia
+
 Rest of Asia Pacific
 
-LAMEA
+**LAMEA**
 
 Brazil
+
 Argentina
+
 UAE
+
 Saudi Arabia
+
 South Africa
+
 Nigeria
+
 Rest of LAMEA
 
-Companies Profiled
+## Companies Profiled
 
 Simfoni Analytics Ltd.
+
 Proactis Holdings PLC.
+
 JAGGAER Inc.
+
 Zycus Inc.
+
 SAP SE
+
 Oracle Corporation
+
 IBM Corporation
+
 Coupa Software Incorporated
+
 Genpact Limited
+
 Rosslyn Data Technologies.
 
-Unique Offerings from KBV Research
+## Unique Offerings from KBV Research
 
 Exhaustive coverage
+
 Highest number of market tables and figures
+
 Subscription based model available
+
 Guaranteed best price
+
 Assured post sales research support with 10% customization free
 
-Procurement Analytics Market Related Reports:
+## Procurement Analytics Market Related Reports:
 
 North America Procurement Analytics Market
+
 Europe Procurement Analytics Market
+
 Asia Pacific Procurement Analytics Market
+
 LAMEA Procurement Analytics Market
 
