@@ -9,85 +9,129 @@ Full Report: https://www.kbvresearch.com/insurance-fraud-detection-market/
 
 The market research report has exhaustive quantitative insights providing a clear picture of the market potential in various segments across the globe with country wise analysis in each discussed region. The key impacting factors of the market have been discussed in the report with the elaborated company profiles of IBM Corporation, Fair Issac Corporation (FICO), SAP SE, PayPal Holdings, Inc., BAE Systems PLC, RELX PLC, Fiserv, Inc., Software AG, ACI Worldwide, Inc. and TransUnion LLC.
 
-Global Insurance Fraud Detection Market Segmentation
+## Global Insurance Fraud Detection Market Segmentation
 
-By Component
+### By Component
 
-•	Solution
+**•	Solution**
+
 Fraud Analytics
+
 Authentication
+
 1.	Multi Factor Authentication
+
 2.	Single Factor Authentication
+
 3.	Risk-Based Authentication
+
 Governance, Risk, and Compliance
+
 Others
 
-•	Services
+**•	Services**
+
 Integration and Consulting Services
+
 Training and Education
+
 Support and Maintenance
 
-By Organization Size
+### By Organization Size
 
 Large Enterprises
+
 Small and Medium Enterprises
 
-By Geography
+### By Geography
 
-North America
+**North America**
 
 US
+
 Canada
+
 Mexico
+
 Rest of North America
 
-Europe
+**Europe**
 
 Germany
+
 UK
+
 France
+
 Russia
+
 Spain
+
 Italy
+
 Rest of Europe
 
-Asia Pacific
+**Asia Pacific**
 
 China
+
 Japan
+
 India
+
 South Korea
+
 Singapore
+
 Malaysia
+
 Rest of Asia Pacific
 
-LAMEA
+**LAMEA**
 
 Brazil
+
 Argentina
+
 UAE
+
 Saudi Arabia
+
 South Africa
+
 Nigeria
+
 Rest of LAMEA
 
-Companies Profiled
+## Companies Profiled
 
 IBM Corporation
+
 Fair Issac Corporation (FICO)
+
 SAP SE
+
 PayPal Holdings, Inc.
+
 BAE Systems PLC
+
 RELX PLC
+
 Fiserv, Inc.
+
 Software AG
+
 ACI Worldwide, Inc.
+
 TransUnion LLC
 
-Insurance Fraud Detection Market Related Reports:
+## Insurance Fraud Detection Market Related Reports:
 
 North America Market
+
 Europe Market
+
 Asia Pacific Market
+
 LAMEA Market
 
