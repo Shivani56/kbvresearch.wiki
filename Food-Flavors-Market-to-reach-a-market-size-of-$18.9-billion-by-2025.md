@@ -10,35 +10,50 @@ Full Report: https://www.kbvresearch.com/food-flavors-market/
 
 The market research report has exhaustive quantitative insights providing a clear picture of the market potential in various segments across the globe with country wise analysis in each discussed region. The key impacting factors of the market have been discussed in the report with the elaborated company profiles of Koninklijke DSM N.V., Archer Daniels Midland Company, FMC Corporation, Kerry Group, Sensient Technologies Corporation, Chr. Hansen Holding A/S, Doehler Group SE, SunOpta, Inc., BASF SE, and Corbion NV.
 
-Global Food Flavors Market Segmentation
+## Global Food Flavors Market Segmentation
 
-By Type
+### By Type
+
 Natural Flavors and
+
 Artificial Flavors
 
 ### By End User
 
 **•	Beverages**
+
 Hot Drinks
+
 Soft Drinks
+
 Alcoholic Drinks
 
 **•	Dairy & Frozen Products**
+
 Dairy Products
+
 Frozen Products
 
 **•	Bakery & Confectionery**
+
 Bakery
+
 Confectionery
+
 Ice Cream
+
 Chocolate
 
 **•	Savory & Snacks**
+
 Savory
+
 Snacks
 
 **•	Animal & Pet Food**
+
 Animal Food
+
 Pet Food
 
 ### By Geography
