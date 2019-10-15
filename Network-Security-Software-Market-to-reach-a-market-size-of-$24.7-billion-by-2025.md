@@ -10,103 +10,153 @@ Full Report: https://www.kbvresearch.com/network-security-software-market/
 
 The market research report has exhaustive quantitative insights providing a clear picture of the market potential in various segments across the globe with country wise analysis in each discussed region. The key impacting factors of the market have been discussed in the report with the elaborated company profiles of Cisco Systems, Inc., SolarWinds Corporation, Symantec Corporation, FireEye, Inc., Avast PLC, Qualys, Inc., Juniper Networks, Inc., FireMon LLC, IBM Corporation and AT&T, Inc.
 
-Global Network Security Software Market Segmentation
+## Global Network Security Software Market Segmentation
 
-By Component
+### By Component
 
-Solution
+**Solution**
 
 •	Firewall
+
 •	Antivirus/Antimalware
+
 •	Data Loss Prevention and DDoS Mitigation
+
 •	Unified Threat Management
+
 •	Intrusion Detection System/Intrusion Prevention System
+
 •	Network Access Control and Secure Web Gateways
+
 •	Vulnerability Scanning and Sandboxing
+
 •	Others
 
-Services
+**Services**
 
 •	Integration & Deployment
+
 •	Advisory & Consulting
+
 •	Support & Maintenance
 
-By Organization Size
+### By Organization Size
 
 Large Enterprises
+
 Small & Medium-Sized Enterprises
 
-By Deployment Type
+### By Deployment Type
 
 On Premise
+
 Cloud
 
-By End User
+### By End User
 
 Government & Public Sector
+
 Healthcare & Life Sciences
+
 Energy & Utilities
+
 Aerospace and Defense
+
 Telecom & IT
+
 BFSI
+
 Others
 
-By Geography
+### By Geography
 
-North America
+**North America**
 
 US
+
 Canada
+
 Mexico
+
 Rest of North America
 
-Europe
+**Europe**
 
 Germany
+
 UK
+
 France
+
 Russia
+
 Spain
+
 Italy
+
 Rest of Europe
 
-Asia Pacific
+**Asia Pacific**
 
 China
+
 Japan
+
 India
+
 South Korea
+
 Singapore
+
 Malaysia
+
 Rest of Asia Pacific
 
-LAMEA
+**LAMEA**
 
 Brazil
+
 Argentina
+
 UAE
+
 Saudi Arabia
+
 South Africa
+
 Nigeria
+
 Rest of LAMEA
 
-Companies Profiled
+## Companies Profiled
 
 Cisco Systems, Inc.
+
 SolarWinds Corporation
+
 Symantec Corporation
+
 FireEye, Inc.
+
 Avast PLC
+
 Qualys, Inc.
+
 Juniper Networks, Inc.
+
 FireMon LLC
+
 IBM Corporation
+
 AT&T, Inc.
 
-Network Security Software Market Related Reports:
+## Network Security Software Market Related Reports:
 
 North America Market
+
 Europe Market
+
 Asia Pacific Market
+
 LAMEA Market
 
