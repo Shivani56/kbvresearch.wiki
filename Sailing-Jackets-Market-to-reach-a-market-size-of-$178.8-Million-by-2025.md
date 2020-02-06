@@ -10,96 +10,139 @@ Structural Insights: https://www.kbvresearch.com/sailing-jackets-market/
 
 The market research report has exhaustive quantitative insights providing a clear picture of the market potential in various segments across the globe with country wise analysis in each discussed region. The key impacting factors of the market have been discussed in the report with the elaborated company profiles of Canadaian Tire Corporation Limited (Helly Hansen), Henri Lloyd International AB (Aligro Group), Gill Marine International Ltd., Marinepool Sportartikel GmbH & Co. KG, Sail Racing International AB, Decathlon S.A., Slam SpA, Burke Marine Company, Zhik Pty Ltd., and Regatta Ltd. (Risol Imports Ltd.)
 
-Recent Strategies Deployed in Sailing Jackets Market
+## Recent Strategies Deployed in Sailing Jackets Market
 
-» Partnerships, Collaborations and Agreements:
+### » Partnerships, Collaborations and Agreements:
 
 Sep-2019: Slam came into partnership with HISWA Te water in which it showcases its latest collections to exhibitors and visitors.
+
 Aug-2019: Gill Marine partnered with Jaguar Vector Racing in which Gill supplies apparel for 2019/2020 seasons. Gill will produce an exclusive and bespoke range of technical and lifestyle apparel for Jaguar Vector Racing as well as support vector in its Worlds Record Programme and upcoming races.
+
 Feb-2019: Gill Marine signed partnership agreement with Great Britain SailGP in which it supplies its latest range of clothing. Under the partnership, Gill Marine designs a bespoke line of Great Britain SailGP Team merchandise.
+
 Feb-2019: Zhik partnered with Australia SailGP Team in which it supplies clothes to SailGP. SailGP will be taking part in all new, highly athletic global SailGP league, racing in cutting edge F50 wingsail, foiling catamarans.
+
 Apr-2018: Helly Hansen, a Canadian Tire Company, came into five year partnership with RNLI for supporting its lifesaving charity's aim of defeating drowning. Helly Hansen supports RNLI through variety of activities including supporting fundraising and safety campaigns, delivering drowning prevention messages to customers, product innovation, generating income, and supplying new kit to RNLI.
 
-» Acquisition and Mergers:
+### » Acquisition and Mergers:
 
 May-2018: Canadian Tire acquired Helly Hansen, a Norway-based sportswear company. Helly Hansen is engaged in producing textiles and gear for sports and work on the oceans and in the mountains. The acquisition provides a tremendous opportunity to Canadian Tire to expand its business in producing various types of clothes for outdoor gear and active living.
+
 Feb-2018: Gill Marine announced the completion of Gill North America, a leading marine brand in Canada, Mexico, Caribbean, and United States. The acquisition brings enhanced benefits to the US customers of Gill Marine and exceeds its annual revenues.
+
 Oct-2017: Canadian Tire's Company, Helly Hansen took over Musto, a London's clothing company that supplies its products to British sailing and equestrian Olympic teams. The acquisition helps Helly Hansen in expanding its business in UK's higher-end outdoor clothing market.
 
-» Product Launches and Product Expansions:
+### » Product Launches and Product Expansions:
 
 May-2019: Henri Lloyd launched its new Fremantle range in London, produced in their factory in Europe. The Fremantle range includes light-weight and durable collection aimed at sportsboat sailor and inshore keelboat.
+
 Dec-2018: Gill Marine introduced its latest collection of clothings including race ocean jackets, race fusion systems, OS2 systems, eyewear, footwear, watches, etc. The launch of its latest collection is aimed at fulfilling the needs of elite level sailor with advanced technological details.
 
-Global Sailing Jackets Market Segmentation
+## Global Sailing Jackets Market Segmentation
 
-By End User
+### By End User
 
 Kids
+
 Women
+
 Men
 
-By Distribution Channel
+### By Distribution Channel
 
 Online
+
 Offline
 
-By Geography
+### By Geography
 
-North America
+**North America**
 
 US
+
 Canada
+
 Mexico
+
 Rest of North America
 
-Europe
+**Europe**
 
 Germany
+
 UK
+
 France
+
 Russia
+
 Spain
+
 Italy
+
 Rest of Europe
 
-Asia Pacific
+**Asia Pacific**
 
 China
+
 Japan
+
 India
+
 South Korea
+
 Singapore
+
 Australia
+
 Rest of Asia Pacific
 
-LAMEA
+**LAMEA**
 
 Brazil
+
 Argentina
+
 UAE
+
 Saudi Arabia
+
 South Africa
+
 Nigeria
+
 Rest of LAMEA
 
-Companies Profiled
+## Companies Profiled
 
 Canadaian Tire Corporation Limited (Helly Hansen)
+
 Henri Lloyd International AB (Aligro Group)
+
 Gill Marine International Ltd.
+
 Marinepool Sportartikel GmbH & Co. KG
+
 Sail Racing International AB
+
 Decathlon S.A.
+
 Slam SpA
+
 Burke Marine Company
+
 Zhik Pty Ltd.
+
 Regatta Ltd. (Risol Imports Ltd.)
 
-Sailing Jackets Market Related Reports:
+## Sailing Jackets Market Related Reports:
 
 North America Market
+
 Europe Market
+
 Asia Pacific Market
+
 LAMEA Market
 
