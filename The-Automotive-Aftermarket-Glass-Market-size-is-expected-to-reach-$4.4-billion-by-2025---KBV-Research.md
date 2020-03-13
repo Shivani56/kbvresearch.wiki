@@ -76,8 +76,8 @@
 <li>Webasto Group</li>
 </ul>
 <p><strong>Automotive Aftermarket Glass Market Related Reports:</strong></p>
-<p><strong><a href="https://www.kbvresearch.com/north-america-automotive-aftermarket-glass-market/">North America Market</a></strong></p>
-<p><strong><a href="https://www.kbvresearch.com/europe-automotive-aftermarket-glass-market/">Europe Market</a></strong></p>
-<p><strong><a href="https://www.kbvresearch.com/asia-pacific-automotive-aftermarket-glass-market/">Asia Pacific Market</a></strong></p>
-<p><strong><a href="https://www.kbvresearch.com/lamea-automotive-aftermarket-glass-market/">LAMEA Market</a></strong></p>
-<p>&nbsp;</p>
+<p><a href="https://www.kbvresearch.com/north-america-automotive-aftermarket-glass-market/"><strong>North America Market</strong></a></p>
+<p><a href="https://www.kbvresearch.com/europe-automotive-aftermarket-glass-market/"><strong>Europe Market</strong></a></p>
+<p><a href="https://www.kbvresearch.com/asia-pacific-automotive-aftermarket-glass-market/"><strong>Asia Pacific Market</strong></a></p>
+<p><a href="https://www.kbvresearch.com/lamea-automotive-aftermarket-glass-market/"><strong>LAMEA Market</strong></a></p>
+<p>&nbsp;</p>[https://www.kbvresearch.com/automotive-aftermarket-glass-market/](https://www.kbvresearch.com/automotive-aftermarket-glass-market/)
